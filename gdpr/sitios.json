@@ -2350,5 +2350,13 @@
     "mail": "gmail",
     "accion": "",
     "estado": ""
+  },
+  {
+    "sitio": "https://puriganggaresort.com/",
+    "descripcion": "Hotel resort en Bali, Indonesia (Puri Gangga Resort); siguen enviando correos",
+    "usuario": "",
+    "mail": "gmail",
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (respuesta a lestari@puriganggaresort.com)"
   }
 ]
