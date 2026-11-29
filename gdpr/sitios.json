@@ -476,8 +476,8 @@
     "descripcion": "Banco de iconos e ilustraciones (Icons8)",
     "usuario": "",
     "mail": "outlook",
-    "accion": "borrar la cuenta desde sus ajustes",
-    "estado": "pendiente: borrar la cuenta desde sus ajustes (Perfil > Ajustes de la cuenta > Eliminar cuenta); lo haces tú"
+    "accion": "solicitar borrado completo de datos",
+    "estado": "cuenta borrada por el usuario; falta pedir por el formulario icons8.com/contact que confirmen el borrado completo"
   },
   {
     "sitio": "https://justwatch.com/",
