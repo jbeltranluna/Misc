@@ -477,7 +477,7 @@
     "usuario": "",
     "mail": "outlook",
     "accion": "solicitar borrado completo de datos",
-    "estado": "cuenta borrada por el usuario; falta pedir por el formulario icons8.com/contact que confirmen el borrado completo"
+    "estado": "solicitado el 29/11/2026 por el chat de soporte, con acuse de recibo (pasado al DPO); cuenta ya borrada por el usuario; plazo de respuesta hasta el 29/12/2026"
   },
   {
     "sitio": "https://justwatch.com/",
@@ -549,7 +549,7 @@
     "usuario": "",
     "mail": "outlook",
     "accion": "borrar la cuenta desde sus ajustes",
-    "estado": "pendiente: borrar la cuenta desde sus ajustes (perfil de mckinsey.com > Eliminar cuenta); lo haces tú"
+    "estado": "sin cuenta: al iniciar sesión redirige al registro; queda borrar la contraseña de Google"
   },
   {
     "sitio": "https://live.com/",
