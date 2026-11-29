@@ -392,22 +392,6 @@
     "estado": "solicitado 2026-11-11 a dpo@stripe.com; plazo de respuesta hasta 2026-12-11"
   },
   {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://segurcaixaadeslas.es/",
-    "descripcion": "Seguro de salud Adeslas",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://adobe.com/",
     "descripcion": "Cuenta de Adobe (Creative Cloud, Acrobat)",
     "usuario": "",
@@ -416,48 +400,8 @@
     "estado": "solicitado 2026-11-11 a DPO@Adobe.com; caso 1014526; respondido «I AGREE» 2026-11-29 para cerrar la cuenta y borrar los datos; pendiente de su confirmación"
   },
   {
-    "sitio": "https://airbnb.es/",
-    "descripcion": "Alquiler de alojamientos (Airbnb)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://force.com/",
-    "descripcion": "Área de cliente de los supermercados Alcampo",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://alibaba.com/",
     "descripcion": "Cuenta de Alibaba",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://aliexpress.com/",
-    "descripcion": "Tienda online china de AliExpress",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://amazon.es/",
-    "descripcion": "Tienda online de Amazon (España, Reino Unido y Alemania)",
-    "usuario": "",
-    "mail": "gmail; otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://amazon.work/",
-    "descripcion": "Portal de empleo de Amazon (Amazon (empleo))",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -480,114 +424,10 @@
     "estado": ""
   },
   {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://backmarket.es/",
-    "descripcion": "Tienda online de electrónica reacondicionada (Back Market)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://bbva.com/",
-    "descripcion": "Web de BBVA, sin identificar con certeza para qué servicio",
-    "usuario": "",
-    "mail": "gmail2",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://booking.com/",
-    "descripcion": "Web de reservas de alojamiento y viajes (Booking)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://bricolemar.com/",
-    "descripcion": "Tienda de bricolaje (Bricolemar)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "gmail; trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://callofduty.com/",
     "descripcion": "Cuenta de Activision (Call of Duty)",
     "usuario": "",
     "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://canaldeisabelsegunda.es/",
-    "descripcion": "Canal de Isabel II: oficina virtual del agua",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://canalpaciente.org/",
-    "descripcion": "Portal de pacientes de una clínica, sin identificar con certeza (Canal Paciente)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://carrefour.es/",
-    "descripcion": "Supermercados Carrefour: cuenta de cliente",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://centromedicoim.com/",
-    "descripcion": "Portal de pacientes de un centro médico, sin identificar con certeza (Centro Médico IM)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://chollometro.com/",
-    "descripcion": "Comunidad de ofertas y descuentos (Chollometro)",
-    "usuario": "",
-    "mail": "gmail",
     "accion": "",
     "estado": ""
   },
@@ -600,14 +440,6 @@
     "estado": ""
   },
   {
-    "sitio": "android: com.citibox.android",
-    "descripcion": "Taquillas inteligentes para recibir paquetes en tu edificio (Citibox)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "android: com.clubvips.app",
     "descripcion": "App de fidelización Club by (antes Club VIPS) de los restaurantes VIPS, Foster's Hollywood, Ginos y TGI Fridays (grupo Alsea)",
     "usuario": "",
@@ -616,80 +448,8 @@
     "estado": "solicitado 2026-11-12 a dpd@alsea.net y bajasclubby@alsea.net; plazo de respuesta hasta 2026-12-12"
   },
   {
-    "sitio": "https://cmed-online.com/",
-    "descripcion": "Plataforma médica online, sin identificar con certeza (CMED online)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://comunidaddefamilias.com/",
-    "descripcion": "Web sin identificar con certeza (Comunidad de Familias)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://cortefiel.com/",
-    "descripcion": "Tienda online de moda Cortefiel",
-    "usuario": "",
-    "mail": "otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://coursera.org/",
-    "descripcion": "Plataforma de cursos online universitarios (Coursera)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://create-store.com/",
     "descripcion": "Tienda online de pequeño electrodoméstico, sin identificar con certeza (Create)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://curenergia.es/",
-    "descripcion": "Comercializadora de electricidad de referencia del grupo Iberdrola (Curenergía)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://dazn.com/",
-    "descripcion": "Plataforma de deportes en streaming (DAZN)",
-    "usuario": "",
-    "mail": "otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://decathlon.es/",
-    "descripcion": "Tienda de deportes Decathlon",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://madrid.es/",
-    "descripcion": "Portal de participación del Ayuntamiento de Madrid (Decide Madrid)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://digimobil.es/",
-    "descripcion": "Operadora de telefonía DIGI",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -704,14 +464,6 @@
     "estado": ""
   },
   {
-    "sitio": "https://disneyplus.com/",
-    "descripcion": "Plataforma de streaming Disney+",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://dribbble.com/",
     "descripcion": "Comunidad de diseñadores para mostrar trabajos (Dribbble)",
     "usuario": "",
@@ -720,64 +472,8 @@
     "estado": ""
   },
   {
-    "sitio": "https://easyjet.com/",
-    "descripcion": "Aerolínea easyJet",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://edenred.es/",
-    "descripcion": "Tarjetas de beneficios para empleados (comida, transporte) (Edenred)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://elcorteingles.es/",
-    "descripcion": "Grandes almacenes El Corte Inglés: cuenta de cliente",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://elasdelascarnes.com/",
-    "descripcion": "Web sin identificar con certeza (Elas de las Carnes)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://elparking.com/",
-    "descripcion": "App de aparcamiento y pago de parkings (ElParking)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://endesaclientes.com/",
-    "descripcion": "Endesa: área de clientes de luz y gas",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://entradas.com/",
     "descripcion": "Venta de entradas de cine y espectáculos (Entradas.com)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://epicgames.com/",
-    "descripcion": "Tienda de videojuegos y cuenta de Epic Games (Fortnite)",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -792,168 +488,8 @@
     "estado": ""
   },
   {
-    "sitio": "https://facebook.com/",
-    "descripcion": "Red social Facebook",
-    "usuario": "",
-    "mail": "otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://fnac.es/",
-    "descripcion": "Tienda online de Fnac",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://forotucson.com/",
-    "descripcion": "Foro de propietarios del Hyundai Tucson (Foro Tucson)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://forocoches.com/",
-    "descripcion": "Foro generalista español (Forocoches)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: taxi.android.client",
-    "descripcion": "App de taxis FREE NOW (antes mytaxi)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://galp.com/",
-    "descripcion": "Cuenta Galp de gasolineras y energía",
-    "usuario": "",
-    "mail": "outlook",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://game.es/",
-    "descripcion": "Tienda de videojuegos GAME",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://github.com/",
-    "descripcion": "Plataforma de repositorios de código (GitHub)",
-    "usuario": "",
-    "mail": "outlook",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://glovoapp.com/",
-    "descripcion": "App de reparto a domicilio (Glovo)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://google.com/",
-    "descripcion": "Cuenta de Google, que incluye Gmail y el resto de sus servicios",
-    "usuario": "",
-    "mail": "gmail; otro; gmail2",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "android: com.gopro.smarty",
     "descripcion": "App y cuenta de GoPro",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hm.com/",
-    "descripcion": "Tienda online de H&M",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hmhospitales.com/",
-    "descripcion": "Hospitales HM: portal del paciente (HM Hospitales)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hollisterco.com/",
-    "descripcion": "Tienda online de moda Hollister",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.ci2.horion",
-    "descripcion": "App sin identificar con certeza (Horion)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hospitalsanrafael.es/",
-    "descripcion": "Hospital San Rafael (Madrid): cita web",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hsnstore.com/",
-    "descripcion": "Tienda online de nutrición deportiva (HSN)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hyundai.com/",
-    "descripcion": "Cuenta de Hyundai para el coche conectado",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://i-de.es/",
-    "descripcion": "i-DE, distribuidora eléctrica del grupo Iberdrola",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://iberdrola.es/",
-    "descripcion": "Iberdrola: cliente de energía y recarga de coche eléctrico",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://iberia.com/",
-    "descripcion": "Aerolínea Iberia e Iberia Club",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -964,70 +500,6 @@
     "descripcion": "Banco de iconos e ilustraciones (Icons8)",
     "usuario": "",
     "mail": "outlook",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://idealista.com/",
-    "descripcion": "Portal inmobiliario (Idealista)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://ikea.com/",
-    "descripcion": "Tienda de muebles IKEA y programa IKEA Family",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.proyecto.inacua",
-    "descripcion": "Centros deportivos Inacua",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.instagram.android",
-    "descripcion": "Red social Instagram",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://institutoorl-iom.com/",
-    "descripcion": "Instituto de otorrinolaringología: cita online (Instituto ORL-IOM)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://intimissimi.com/",
-    "descripcion": "Tienda online de lencería Intimissimi",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://ista.es/",
-    "descripcion": "Lecturas de contadores de calefacción y agua (ista)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://just-eat.es/",
-    "descripcion": "Plataforma de comida a domicilio (Just Eat)",
-    "usuario": "",
-    "mail": "gmail",
     "accion": "",
     "estado": ""
   },
@@ -1048,96 +520,8 @@
     "estado": ""
   },
   {
-    "sitio": "https://klm.com/",
-    "descripcion": "Aerolínea KLM y programa Flying Blue",
-    "usuario": "",
-    "mail": "otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.m.qr",
-    "descripcion": "App lectora de códigos QR, sin identificar con certeza (Lector QR)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://lefties.com/",
-    "descripcion": "Tienda online de moda Lefties (Inditex)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://leroymerlin.es/",
-    "descripcion": "Tienda de bricolaje Leroy Merlin",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://lgaccount.com/",
-    "descripcion": "Cuenta LG y tienda online de LG",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://lidl.com/",
-    "descripcion": "Supermercados Lidl: cuenta de cliente y Lidl Plus",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://linkedin.com/",
-    "descripcion": "Red social profesional (LinkedIn)",
-    "usuario": "",
-    "mail": "gmail2; gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://listarobinson.es/",
-    "descripcion": "Lista Robinson para no recibir publicidad",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://livenation.es/",
     "descripcion": "Venta de entradas de conciertos (Live Nation)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://loteriasyapuestas.es/",
-    "descripcion": "Juego online de Loterías y Apuestas del Estado",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://lowi.es/",
-    "descripcion": "Operadora de telefonía Lowi y su programa de recomendación (Aklamio)",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
