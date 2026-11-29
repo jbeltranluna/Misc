@@ -476,8 +476,8 @@
     "descripcion": "Banco de iconos e ilustraciones (Icons8)",
     "usuario": "",
     "mail": "outlook",
-    "accion": "",
-    "estado": ""
+    "accion": "borrar la cuenta desde sus ajustes",
+    "estado": "pendiente: borrar la cuenta desde sus ajustes (Perfil > Ajustes de la cuenta > Eliminar cuenta); lo haces tú"
   },
   {
     "sitio": "https://justwatch.com/",
@@ -548,8 +548,8 @@
     "descripcion": "Web de McKinsey (perfil o candidatura)",
     "usuario": "",
     "mail": "outlook",
-    "accion": "",
-    "estado": ""
+    "accion": "borrar la cuenta desde sus ajustes",
+    "estado": "pendiente: borrar la cuenta desde sus ajustes (perfil de mckinsey.com > Eliminar cuenta); lo haces tú"
   },
   {
     "sitio": "https://live.com/",
@@ -812,8 +812,8 @@
     "descripcion": "Comunidad de preguntas y respuestas de programación (Stack Overflow)",
     "usuario": "",
     "mail": "outlook",
-    "accion": "",
-    "estado": ""
+    "accion": "borrar la cuenta desde sus ajustes",
+    "estado": "pendiente: borrar la cuenta desde sus ajustes (Perfil > Ajustes > Eliminar perfil); lo haces tú"
   },
   {
     "sitio": "https://starressa.com/",
