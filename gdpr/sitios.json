@@ -549,7 +549,7 @@
     "usuario": "",
     "mail": "outlook",
     "accion": "borrar la cuenta desde sus ajustes",
-    "estado": "sin cuenta: al iniciar sesión redirige al registro; queda borrar la contraseña de Google"
+    "estado": "completado: borrado confirmado y contraseña de Google eliminada"
   },
   {
     "sitio": "https://live.com/",
