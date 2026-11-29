@@ -408,34 +408,10 @@
     "estado": ""
   },
   {
-    "sitio": "https://americanexpress.com/",
-    "descripcion": "Tarjetas American Express",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://apple.com/",
-    "descripcion": "Cuenta de Apple (Apple ID), incluida la app de Apple TV",
-    "usuario": "",
-    "mail": "gmail; otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://callofduty.com/",
     "descripcion": "Cuenta de Activision (Call of Duty)",
     "usuario": "",
     "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://cinesa.es/",
-    "descripcion": "Cines Cinesa",
-    "usuario": "",
-    "mail": "gmail",
     "accion": "",
     "estado": ""
   },
@@ -544,14 +520,6 @@
     "estado": ""
   },
   {
-    "sitio": "https://madrilena.es/",
-    "descripcion": "Distribuidora de gas: oficina virtual (Madrileña Red de Gas)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://magicplan.app/",
     "descripcion": "App para hacer planos de viviendas (magicplan)",
     "usuario": "",
@@ -568,34 +536,10 @@
     "estado": ""
   },
   {
-    "sitio": "https://mango.com/",
-    "descripcion": "Tienda online de Mango",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://massimodutti.com/",
-    "descripcion": "Tienda online de Massimo Dutti",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://mathworks.com/",
     "descripcion": "Cuenta MathWorks (MATLAB)",
     "usuario": "",
     "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://hbomax.com/",
-    "descripcion": "Plataforma de streaming de HBO (antes HBO España y HBO Max) (Max (HBO))",
-    "usuario": "",
-    "mail": "otro",
     "accion": "",
     "estado": ""
   },
@@ -608,66 +552,10 @@
     "estado": ""
   },
   {
-    "sitio": "https://mediamarkt.es/",
-    "descripcion": "Tienda de electrónica MediaMarkt",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://mercadona.es/",
-    "descripcion": "Mercadona: facturas de compras",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://live.com/",
     "descripcion": "Cuenta Microsoft, que incluye Hotmail/Outlook",
     "usuario": "",
     "mail": "outlook; hotmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo; outlook",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: es.gob.interior.policia.midni",
-    "descripcion": "App oficial del DNI de la Policía Nacional (MiDNI)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://educacion.gob.es/",
-    "descripcion": "Sede electrónica del Ministerio de Educación; organismo público",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://miravia.es/",
-    "descripcion": "Tienda online de Alibaba para España (Miravia)",
-    "usuario": "",
-    "mail": "gmail; otro",
     "accion": "",
     "estado": ""
   },
@@ -678,38 +566,6 @@
     "mail": "hotmail",
     "accion": "solicitar borrado completo de datos",
     "estado": "vía de borrado sin localizar; monografias.com no responde (el dominio no resuelve)"
-  },
-  {
-    "sitio": "https://movistar.es/",
-    "descripcion": "Comunidad de clientes de Movistar",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://movistarplus.es/",
-    "descripcion": "Plataforma de televisión Movistar Plus+",
-    "usuario": "",
-    "mail": "otro; gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.mutua.mutua",
-    "descripcion": "Aseguradora Mutua Madrileña",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://naturitas.es/",
-    "descripcion": "Tienda online de productos naturales y parafarmacia (Naturitas)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
   },
   {
     "sitio": "https://nespresso.com/",
@@ -728,38 +584,6 @@
     "estado": "pte borrar contraseña de google"
   },
   {
-    "sitio": "https://netflix.com/",
-    "descripcion": "Plataforma de streaming (Netflix)",
-    "usuario": "",
-    "mail": "otro; gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://nike.com/",
-    "descripcion": "Tienda online de Nike",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://nintendo.com/",
-    "descripcion": "Cuenta Nintendo para la eShop y las consolas",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://norauto.es/",
-    "descripcion": "Talleres y tienda del automóvil Norauto",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://nordaccount.com/",
     "descripcion": "Cuenta de NordVPN",
     "usuario": "",
@@ -776,42 +600,10 @@
     "estado": ""
   },
   {
-    "sitio": "android: es.o2.mio2",
-    "descripcion": "Operadora de telefonía O2",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://octopusenergy.es/",
-    "descripcion": "Comercializadora de electricidad (Octopus Energy)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://one.com/",
     "descripcion": "Proveedor de dominios y alojamiento web (one.com)",
     "usuario": "",
     "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://onepark.co/",
-    "descripcion": "Reserva de parkings Onepark",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://opel.com/",
-    "descripcion": "Cuenta myOpel del coche",
-    "usuario": "",
-    "mail": "gmail",
     "accion": "",
     "estado": ""
   },
@@ -840,22 +632,6 @@
     "estado": "vía localizada: formulario https://www.oracle.com/legal/data-privacy-inquiry-form/ ; la cuenta se borra sola tras 18 meses sin iniciar sesión"
   },
   {
-    "sitio": "https://orange.es/",
-    "descripcion": "Operadora de telefonía Orange",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://oysho.com/",
-    "descripcion": "Tienda online de Oysho",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://padelclick.com/",
     "descripcion": "Reservas de pistas de pádel (Padelclick)",
     "usuario": "",
@@ -866,14 +642,6 @@
   {
     "sitio": "https://pavapark.com/",
     "descripcion": "Aparcamiento, sin identificar con certeza (Pavapark)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://paypal.com/",
-    "descripcion": "Pagos online PayPal",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -904,14 +672,6 @@
     "estado": ""
   },
   {
-    "sitio": "https://playtomic.io/",
-    "descripcion": "App de reservas de pádel y otros deportes (Playtomic)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://podimo.com/",
     "descripcion": "Plataforma de podcasts y audiolibros (Podimo)",
     "usuario": "",
@@ -924,14 +684,6 @@
     "descripcion": "Web sin identificar con certeza (Porque tú vuelves)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "",
     "accion": "",
     "estado": ""
   },
@@ -968,14 +720,6 @@
     "estado": ""
   },
   {
-    "sitio": "https://pullandbear.com/",
-    "descripcion": "Tienda online de Pull&Bear",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://puravidaclothes.com/",
     "descripcion": "Tienda online de moda, sin identificar con certeza (Pura Vida)",
     "usuario": "",
@@ -988,62 +732,6 @@
     "descripcion": "Web sin identificar con certeza (Push by Crys Dyaz)",
     "usuario": "",
     "mail": "otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://qdiagnostica.com/",
-    "descripcion": "Laboratorio de análisis clínicos, sin identificar con certeza (Q Diagnóstica)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://qatarairways.com/",
-    "descripcion": "Aerolínea Qatar Airways",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://quironsalud.com/",
-    "descripcion": "Hospitales Quirónsalud: área de paciente",
-    "usuario": "",
-    "mail": "gmail; otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://realmadrid.com/",
-    "descripcion": "Cuenta de socio o aficionado del Real Madrid",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://renfe.com/",
-    "descripcion": "Renfe: compra de billetes de tren y Cercanías",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://repsol.es/",
-    "descripcion": "Repsol: área de cliente de luz y gas y de carburantes",
-    "usuario": "",
-    "mail": "gmail",
     "accion": "",
     "estado": ""
   },
@@ -1064,36 +752,12 @@
     "estado": "solicitado 2026-11-11 a support.eu@lefant.com; plazo de respuesta hasta 2026-12-11"
   },
   {
-    "sitio": "android: com.ryanair.cheapflights",
-    "descripcion": "Aerolínea de bajo coste (Ryanair)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://scalperscompany.com/",
-    "descripcion": "Tienda online de moda Scalpers",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://scribd.com/",
     "descripcion": "Biblioteca digital de libros, audiolibros y documentos por suscripción (Scribd)",
     "usuario": "",
     "mail": "gmail; hotmail",
     "accion": "solicitar borrado completo de datos",
     "estado": "pte borrar contraseña de google"
-  },
-  {
-    "sitio": "https://seg-social.gob.es/",
-    "descripcion": "Seguridad Social: acceso con Cl@ve; organismo público",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
   },
   {
     "sitio": "https://series.ly/",
@@ -1104,68 +768,12 @@
     "estado": ""
   },
   {
-    "sitio": "https://sfera.com/",
-    "descripcion": "Tienda online de moda Sfera",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://sharkninja.com/",
-    "descripcion": "Electrodomésticos Shark y Ninja (SharkNinja)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://shein.com/",
-    "descripcion": "Tienda online de moda low cost (SHEIN)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://shutterstock.com/",
     "descripcion": "Banco de imágenes (Shutterstock)",
     "usuario": "",
     "mail": "hotmail",
     "accion": "solicitar borrado completo de datos",
     "estado": "solicitado 2026-11-11 a privacy@shutterstock.com; plazo de respuesta hasta 2026-12-11"
-  },
-  {
-    "sitio": "https://simyo.es/",
-    "descripcion": "Operadora de telefonía Simyo",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo; otro",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://sklum.com/",
-    "descripcion": "Tienda online de muebles (Sklum)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: net.skyscanner.android.main",
-    "descripcion": "Buscador de vuelos y hoteles (Skyscanner)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
   },
   {
     "sitio": "https://skyshowtime.com/",
@@ -1186,38 +794,6 @@
   {
     "sitio": "https://solomamparas.es/",
     "descripcion": "Tienda online de mamparas de baño (Solomamparas)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://sony.com/",
-    "descripcion": "Cuenta de Sony y PlayStation Network (Sony / PlayStation)",
-    "usuario": "",
-    "mail": "outlook",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://splitwise.com/",
-    "descripcion": "App para repartir gastos (Splitwise)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://spotify.com/",
-    "descripcion": "Servicio de música en streaming (Spotify)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://myspringfield.com/",
-    "descripcion": "Tienda online de moda Springfield",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -1256,58 +832,10 @@
     "estado": ""
   },
   {
-    "sitio": "https://synlab.es/",
-    "descripcion": "Laboratorio de análisis clínicos: resultados online (SYNLAB)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://taleo.net/",
     "descripcion": "Portal de candidaturas de empleo de una empresa (Oracle Taleo) (Taleo (empleo))",
     "usuario": "",
     "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://flytap.com/",
-    "descripcion": "Aerolínea TAP Air Portugal",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://sanidadmadrid.org/",
-    "descripcion": "Tarjeta Sanitaria Virtual de la Comunidad de Madrid; organismo público (Tarjeta Sanitaria Madrid)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://taxdown.es/",
-    "descripcion": "Servicio online para hacer la declaración de la renta (TaxDown)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://telpark.com/",
-    "descripcion": "App para pagar el aparcamiento en la calle y en parkings (Telpark)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
     "accion": "",
     "estado": ""
   },
@@ -1344,24 +872,8 @@
     "estado": ""
   },
   {
-    "sitio": "https://themoviedb.org/",
-    "descripcion": "Base de datos colaborativa de cine y series (TMDB)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://todonenes.com/",
     "descripcion": "Tienda online de productos infantiles, sin identificar con certeza (Todo Nenes)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.tplink.tpm5",
-    "descripcion": "App de los routers Wi-Fi Deco de TP-Link",
     "usuario": "",
     "mail": "gmail",
     "accion": "",
@@ -1380,46 +892,6 @@
     "descripcion": "Antigua red social y operadora de telefonía Tuenti",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "android: com.tulotero",
-    "descripcion": "App para jugar a la lotería online (TuLotero)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://turkishairlines.com/",
-    "descripcion": "Aerolínea Turkish Airlines",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://twitch.tv/",
-    "descripcion": "Plataforma de streaming en directo (Twitch)",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://uber.com/",
-    "descripcion": "Transporte con conductor y reparto de comida (Uber y Uber Eats)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://ubs.com/",
-    "descripcion": "Banco suizo UBS: acceso de broker",
-    "usuario": "",
-    "mail": "",
     "accion": "",
     "estado": ""
   },
@@ -1448,38 +920,6 @@
     "estado": "solicitado 2026-11-11 a support@ui8.net; plazo de respuesta hasta 2026-12-11"
   },
   {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://laboratoriounilabs.es/",
-    "descripcion": "Laboratorio de análisis clínicos Unilabs",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://uniqlo.com/",
-    "descripcion": "Tienda online de Uniqlo",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://ups.com/",
-    "descripcion": "Mensajería UPS",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://vandal.net/",
     "descripcion": "Web de noticias de videojuegos (Vandal)",
     "usuario": "",
@@ -1504,26 +944,10 @@
     "estado": ""
   },
   {
-    "sitio": "https://vitaminajota.com/",
-    "descripcion": "Web sin identificar con certeza (Vitamina Jota)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "android: vivino.web.app",
     "descripcion": "App para valorar y comprar vinos (Vivino)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "",
     "accion": "",
     "estado": ""
   },
@@ -1534,22 +958,6 @@
     "mail": "hotmail",
     "accion": "solicitar borrado completo de datos",
     "estado": "solicitado 2026-11-11 a webintoapp@gmail.com; plazo de respuesta hasta 2026-12-11"
-  },
-  {
-    "sitio": "https://westwing.es/",
-    "descripcion": "Tienda online de decoración (Westwing)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://whatsapp.com/",
-    "descripcion": "Mensajería WhatsApp",
-    "usuario": "",
-    "mail": "",
-    "accion": "",
-    "estado": ""
   },
   {
     "sitio": "android: com.wikiloc.wikilocandroid",
@@ -1576,14 +984,6 @@
     "estado": ""
   },
   {
-    "sitio": "https://womensecret.com/",
-    "descripcion": "Tienda online de lencería Women'secret",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://wonderbox.es/",
     "descripcion": "Cajas regalo de experiencias (Wonderbox)",
     "usuario": "",
@@ -1596,38 +996,6 @@
     "descripcion": "Plataforma de blogs y webs (WordPress.com)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://workandlife.com/",
-    "descripcion": "Web sin identificar con certeza (Work and Life)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "(oculto: cuenta de trabajo)",
-    "descripcion": "Cuenta de trabajo",
-    "usuario": "",
-    "mail": "trabajo",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://myworkdayjobs.com/",
-    "descripcion": "Portal de candidaturas de empleo de una empresa (Workday) (Workday (empleo))",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://x.com/",
-    "descripcion": "Red social X (antes Twitter), incluida la cuenta de desarrollador (X (Twitter))",
-    "usuario": "",
-    "mail": "",
     "accion": "",
     "estado": ""
   },
@@ -1672,38 +1040,6 @@
     "estado": "solicitado 2026-11-12 a dpo@yuka.io; plazo de respuesta hasta 2026-12-12"
   },
   {
-    "sitio": "https://zalando.com/",
-    "descripcion": "Tienda online de moda (Zalando)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://zalando-prive.es/",
-    "descripcion": "Ventas privadas de moda de Zalando (Lounge) (Zalando Privé)",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://zara.com/",
-    "descripcion": "Tienda online de Zara",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://zarahome.com/",
-    "descripcion": "Tienda online de Zara Home",
-    "usuario": "",
-    "mail": "gmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://zeldadungeon.net/",
     "descripcion": "Wiki y foro de Zelda (Zelda Dungeon)",
     "usuario": "",
@@ -1712,26 +1048,10 @@
     "estado": ""
   },
   {
-    "sitio": "https://zoom.us/",
-    "descripcion": "Videollamadas Zoom",
-    "usuario": "",
-    "mail": "hotmail",
-    "accion": "",
-    "estado": ""
-  },
-  {
     "sitio": "https://zurichspain.com/",
     "descripcion": "Aseguradora Zurich: área de cliente",
     "usuario": "",
     "mail": "",
-    "accion": "",
-    "estado": ""
-  },
-  {
-    "sitio": "https://alvaromoreno.com/",
-    "descripcion": "Tienda online de moda Álvaro Moreno",
-    "usuario": "",
-    "mail": "gmail",
     "accion": "",
     "estado": ""
   },
