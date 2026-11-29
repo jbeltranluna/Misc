@@ -404,8 +404,8 @@
     "descripcion": "Cuenta de Alibaba",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "borrado desde la propia cuenta, sin comprobar: ajustes de la cuenta de Alibaba; no pude leer su política"
   },
   {
     "sitio": "https://callofduty.com/",
@@ -428,16 +428,16 @@
     "descripcion": "Tienda online de pequeño electrodoméstico, sin identificar con certeza (Create)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (rgpd@create-store.com)"
   },
   {
     "sitio": "https://discarluxonline.es/",
-    "descripcion": "Tienda online de iluminación, sin identificar con certeza (Discarlux)",
+    "descripcion": "Tienda online de carne de vacuno premium (Discarlux)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (administracion@discarlux.es)"
   },
   {
     "sitio": "https://dribbble.com/",
@@ -452,24 +452,24 @@
     "descripcion": "Venta de entradas de cine y espectáculos (Entradas.com)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía localizada: formulario de contacto de entradas.com para el DPO; no dan correo"
   },
   {
     "sitio": "https://estoreslowcost.com/",
     "descripcion": "Tienda online de estores y cortinas (Estores Low Cost)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (info@cortinaslowcost.es)"
   },
   {
     "sitio": "android: com.gopro.smarty",
     "descripcion": "App y cuenta de GoPro",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "borrado desde la propia cuenta, sin comprobar: ajustes de la cuenta de GoPro; no pude abrir su política"
   },
   {
     "sitio": "https://icons8.com/",
@@ -500,8 +500,8 @@
     "descripcion": "Venta de entradas de conciertos (Live Nation)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (privacy@livenation.es)"
   },
   {
     "sitio": "https://lucidchart.com/",
@@ -532,8 +532,8 @@
     "descripcion": "Tienda de muebles y decoración (Maisons du Monde)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (dpo@maisonsdumonde.com)"
   },
   {
     "sitio": "https://mathworks.com/",
@@ -572,8 +572,8 @@
     "descripcion": "Café Nespresso",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (datos.personales@nespresso-sp.com)"
   },
   {
     "sitio": "https://nestlebebe.es/",
@@ -596,8 +596,8 @@
     "descripcion": "Portal de vivienda de obra nueva (Nuevos Vecinos)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (privacidad@pisos.com)"
   },
   {
     "sitio": "https://one.com/",
@@ -636,16 +636,16 @@
     "descripcion": "Reservas de pistas de pádel (Padelclick)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía de borrado sin localizar; su web tiene el certificado caducado"
   },
   {
     "sitio": "https://pavapark.com/",
     "descripcion": "Aparcamiento, sin identificar con certeza (Pavapark)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (dpo@pavasal.com)"
   },
   {
     "sitio": "https://pdpaola.com/",
@@ -660,8 +660,8 @@
     "descripcion": "Portal web sin identificar con certeza; posible acceso de trabajo (PI Web Services)",
     "usuario": "",
     "mail": "gmail2",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía de borrado sin localizar; el dominio ya no resuelve"
   },
   {
     "sitio": "https://pixoworld.com/",
@@ -681,11 +681,11 @@
   },
   {
     "sitio": "https://porquetuvuelves.com/",
-    "descripcion": "Web sin identificar con certeza (Porque tú vuelves)",
+    "descripcion": "Programa de fidelización «Porque tú vuelves» de Moeve (antes Cepsa)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (derechos.arco@moeveglobal.com, junto con Starressa)"
   },
   {
     "sitio": "https://getpostman.com/",
@@ -724,8 +724,8 @@
     "descripcion": "Tienda online de moda, sin identificar con certeza (Pura Vida)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (info@puravidaclothes.com)"
   },
   {
     "sitio": "https://pushbycrysdyaz.com/",
@@ -785,27 +785,27 @@
   },
   {
     "sitio": "https://smartr.me/",
-    "descripcion": "Web sin identificar con certeza (smartr)",
+    "descripcion": "Plataforma de selección de personal SmartRecruiters (smartr)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía de borrado sin localizar; smartr.me redirige a SmartRecruiters, plataforma de selección que trata datos por cuenta de empresas"
   },
   {
     "sitio": "https://solomamparas.es/",
     "descripcion": "Tienda online de mamparas de baño (Solomamparas)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (dpo@altabir.es)"
   },
   {
     "sitio": "https://sprintersports.com/",
     "descripcion": "Tienda de deportes Sprinter",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía de borrado sin localizar; su web no deja leer la política de privacidad"
   },
   {
     "sitio": "https://stackoverflow.com/",
@@ -817,19 +817,19 @@
   },
   {
     "sitio": "https://starressa.com/",
-    "descripcion": "Web sin identificar con certeza (Starressa)",
+    "descripcion": "Tarjeta de fidelización Starressa de Moeve (antes Cepsa)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (derechos.arco@moeveglobal.com, junto con Porque tú vuelves)"
   },
   {
     "sitio": "https://sweeek.es/",
     "descripcion": "Tienda online de muebles (Sweeek)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (privacy@walibuy.com)"
   },
   {
     "sitio": "https://taleo.net/",
@@ -844,8 +844,8 @@
     "descripcion": "Tienda online china Temu",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "borrado desde la propia cuenta, sin comprobar: Ajustes > Seguridad de la cuenta > Eliminar cuenta en la app; su política no da correo"
   },
   {
     "sitio": "https://thenounproject.com/",
@@ -860,56 +860,56 @@
     "descripcion": "Venta de entradas, ya cerrada e integrada en Eventbrite (Ticketea)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "sin gestión: Ticketea cerró e integró sus cuentas en Eventbrite, que ya está en la tabla"
   },
   {
     "sitio": "https://ticketmaster.es/",
     "descripcion": "Venta de entradas Ticketmaster",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (privacy@ticketmaster.es)"
   },
   {
     "sitio": "https://todonenes.com/",
     "descripcion": "Tienda online de productos infantiles, sin identificar con certeza (Todo Nenes)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (todonenes@todonenes.com)"
   },
   {
     "sitio": "https://tucomunidapp.com/",
     "descripcion": "App de gestión de comunidades de vecinos (TuComunidApp)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (protecciondatos@tucomunidapp.com)"
   },
   {
     "sitio": "https://tuenti.com/",
     "descripcion": "Antigua red social y operadora de telefonía Tuenti",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía de borrado sin localizar; Tuenti cerró y hoy es una marca de O2 (Telefónica)"
   },
   {
     "sitio": "https://udacity.com/",
     "descripcion": "Plataforma de cursos online de tecnología (Udacity)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (privacy@udacity.com)"
   },
   {
     "sitio": "https://udemy.com/",
     "descripcion": "Plataforma de cursos online (Udemy)",
     "usuario": "",
     "mail": "otro; gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "borrado desde la propia cuenta, sin comprobar: ajustes de la cuenta > Cerrar cuenta; no pude abrir su política"
   },
   {
     "sitio": "https://ui8.net/",
@@ -932,8 +932,8 @@
     "descripcion": "Tienda online de muebles y hogar (vidaXL)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (webservice@vidaxl.es)"
   },
   {
     "sitio": "https://vitalsource.com/",
@@ -948,8 +948,8 @@
     "descripcion": "App para valorar y comprar vinos (Vivino)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (privacy@vivino.com)"
   },
   {
     "sitio": "https://webintoapp.com/",
@@ -980,24 +980,24 @@
     "descripcion": "Tienda online Wish",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "mail preparado, sin enviar (DPO@wish.com)"
   },
   {
     "sitio": "https://wonderbox.es/",
     "descripcion": "Cajas regalo de experiencias (Wonderbox)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "vía localizada: formulario de «Ayuda y Contacto» de wonderbox.es o correo postal; no dan correo"
   },
   {
     "sitio": "https://wordpress.com/",
     "descripcion": "Plataforma de blogs y webs (WordPress.com)",
     "usuario": "",
     "mail": "gmail",
-    "accion": "",
-    "estado": ""
+    "accion": "solicitar borrado completo de datos",
+    "estado": "borrado desde la propia cuenta, sin comprobar: Ajustes de la cuenta > Cerrar cuenta en WordPress.com"
   },
   {
     "sitio": "https://xda-developers.com/",
