@@ -397,7 +397,7 @@
     "usuario": "",
     "mail": "hotmail",
     "accion": "solicitar borrado completo de datos",
-    "estado": "solicitado 2026-11-11 a DPO@Adobe.com; caso 1014526; respondido «I AGREE» 2026-11-29 para cerrar la cuenta y borrar los datos; pendiente de su confirmación"
+    "estado": "pte borrar contraseña de google"
   },
   {
     "sitio": "https://alibaba.com/",
@@ -693,7 +693,7 @@
     "usuario": "",
     "mail": "hotmail",
     "accion": "solicitar borrado completo de datos",
-    "estado": "solicitado 2026-11-11 a privacy@postman.com; ticket 453511; sin opción de borrado en la cuenta, pedido de nuevo a help@postman.com el 2026-11-29; plazo de respuesta hasta 2026-12-29"
+    "estado": "solicitado; el 02/12/2026 Postman pide responder a su correo para confirmar la supresión y la harán en 30 días; si no se responde, archivan el ticket el 06/12/2026"
   },
   {
     "sitio": "https://premiosalainnovacion.es/",
