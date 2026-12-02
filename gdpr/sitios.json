@@ -757,7 +757,7 @@
     "usuario": "",
     "mail": "gmail; hotmail",
     "accion": "solicitar borrado completo de datos",
-    "estado": "pte borrar contraseña de google (solo la de gmail; la de hotmail ya está borrada)"
+    "estado": "completado: borrado confirmado y contraseña de Google eliminada"
   },
   {
     "sitio": "https://series.ly/",
