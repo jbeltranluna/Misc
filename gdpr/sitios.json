@@ -693,7 +693,7 @@
     "usuario": "",
     "mail": "hotmail",
     "accion": "solicitar borrado completo de datos",
-    "estado": "solicitado; el 02/12/2026 Postman pide responder a su correo para confirmar la supresión y la harán en 30 días; si no se responde, archivan el ticket el 06/12/2026"
+    "estado": "solicitado; el 02/12/2026 se confirmó por correo la supresión que pidió Postman; dicen que la completan en 30 días; plazo hasta el 01/01/2027"
   },
   {
     "sitio": "https://premiosalainnovacion.es/",
